@@ -26,10 +26,6 @@ if(WEB_COMPILE)
 	add_compile_definitions(WEB_COMPILE)
 endif()
 
-if(USE_NEW_WEB)
-	add_compile_definitions(USE_NEW_WEB)
-endif()
-
 set(DEPLOY_QT_QML_DIRS "${IMTCOREDIR}/Qml")
 deploy_qt(TARGET ${PROJECT_NAME})
 unset(DEPLOY_QT_QML_DIRS)
