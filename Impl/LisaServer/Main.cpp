@@ -13,11 +13,7 @@
 static void InitializeLisaServerResources()
 {
 #ifdef WEB_COMPILE
-	#ifdef USE_NEW_WEB
-		Q_INIT_RESOURCE(lisaWeb);
-	#else
-		Q_INIT_RESOURCE(lisaqmlWeb);
-	#endif
+	Q_INIT_RESOURCE(lisaWeb);
 #endif
 	Q_INIT_RESOURCE(lisaqml);
 	Q_INIT_RESOURCE(LisaLoc);
