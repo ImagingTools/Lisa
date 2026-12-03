@@ -9,5 +9,5 @@
     "dirs": [
 
     ],
-    "output": "${LISADIR}/Bin/web/Resources/jqml.lisa.js"
+    "translation_dir": "../../Impl/LisaLoc/Translations"
 }
